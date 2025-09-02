@@ -1,0 +1,29 @@
+@use "Variable" as *;
+@mixin narrow-display {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+@mixin button{
+      z-index: 5;
+  border: none;
+      border-radius: 20px;
+            top: 0;
+}
+@mixin figure{
+       border: 1px solid rgba(128, 128, 128, 0.412);
+        border-radius: 10px;
+        margin: 0;
+
+}
+@mixin border-hover{
+        border: 1px solid $green-color;
+        transition: 0.6s;
+        box-shadow: 0 8px 12px rgba(0, 0, 0, 0.3),
+          0 12px 20px rgba(0, 0, 0, 0.2);
+}
+@mixin hover-green{
+    background-color: $dark-green;
+    transition: .4s;
+    cursor: pointer;
+}
